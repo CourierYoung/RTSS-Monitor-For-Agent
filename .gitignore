@@ -1,0 +1,15 @@
+# Track source and license files only. Keep builds, settings and recordings local.
+/*
+!/.gitignore
+!/LICENSE
+!/build.py
+!/tools/
+/tools/*
+!/tools/game-perf/
+/tools/game-perf/*
+!/tools/game-perf/broker.py
+!/tools/game-perf/client.py
+!/tools/game-perf/monitor.py
+!/tools/game-perf/sources.py
+!/tools/game-perf/transport.py
+!/tools/game-perf/link.c
